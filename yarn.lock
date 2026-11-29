@@ -1703,12 +1703,11 @@ __metadata:
   linkType: hard
 
 "@babel/runtime-corejs3@npm:^7.10.2":
-  version: 7.18.3
-  resolution: "@babel/runtime-corejs3@npm:7.18.3"
+  version: 7.29.16
+  resolution: "@babel/runtime-corejs3@npm:7.29.16"
   dependencies:
-    core-js-pure: ^3.20.2
-    regenerator-runtime: ^0.13.4
-  checksum: 50319e107e4c3dc6662404daf1079ab1ecd1cb232577bf50e645c5051fa8977f6ce48a44aa1d158ce2beaec76a43df4fc404999bf4f03c66719c3f8b8fe50a4e
+    core-js-pure: ^3.48.0
+  checksum: 13add4ba183b0db2f452736778b454e7a7471e9e1b7d7876d7e19ebc60f995984740c9a9392229045f80f244e652f18928a88e9ba8d1b28ab1be6a300e428d44
   languageName: node
   linkType: hard
 
@@ -5353,7 +5352,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"core-js-pure@npm:^3.20.2, core-js-pure@npm:^3.8.1":
+"core-js-pure@npm:^3.48.0":
+  version: 3.51.0
+  resolution: "core-js-pure@npm:3.51.0"
+  checksum: bede66689617590989a1c3efcbd5caf31643fde6bcb6eb85b7942a1a6faa8e662e17d383a8383e1f8dc4cb175c6538c05bd370b6a80d4968896be674d93f5263
+  languageName: node
+  linkType: hard
+
+"core-js-pure@npm:^3.8.1":
   version: 3.22.8
   resolution: "core-js-pure@npm:3.22.8"
   checksum: 007d2374b6dca116cc2d57da44605be9bd84906022e385da25008a010e8a8d33bfbfde1b3f9dbb999aa270ff0dec57dbac62b080fd2a60dea39ea3b9cfdf763f
@@ -12101,7 +12107,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"regenerator-runtime@npm:^0.13.4, regenerator-runtime@npm:^0.13.9":
+"regenerator-runtime@npm:^0.13.9":
   version: 0.13.9
   resolution: "regenerator-runtime@npm:0.13.9"
   checksum: 65ed455fe5afd799e2897baf691ca21c2772e1a969d19bb0c4695757c2d96249eb74ee3553ea34a91062b2a676beedf630b4c1551cc6299afb937be1426ec55e
