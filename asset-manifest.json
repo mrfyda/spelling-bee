@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/spelling-bee/static/css/main.70a27268.css",
-    "main.js": "/spelling-bee/static/js/main.5baf32bf.js",
-    "static/js/787.d1d4a2c2.chunk.js": "/spelling-bee/static/js/787.d1d4a2c2.chunk.js",
+    "main.css": "/spelling-bee/static/css/main.ab0cbd09.css",
+    "main.js": "/spelling-bee/static/js/main.034af98c.js",
+    "static/js/787.aadca95f.chunk.js": "/spelling-bee/static/js/787.aadca95f.chunk.js",
     "service-worker.js": "/spelling-bee/service-worker.js",
     "index.html": "/spelling-bee/index.html",
-    "main.70a27268.css.map": "/spelling-bee/static/css/main.70a27268.css.map",
-    "main.5baf32bf.js.map": "/spelling-bee/static/js/main.5baf32bf.js.map",
-    "787.d1d4a2c2.chunk.js.map": "/spelling-bee/static/js/787.d1d4a2c2.chunk.js.map"
+    "main.ab0cbd09.css.map": "/spelling-bee/static/css/main.ab0cbd09.css.map",
+    "main.034af98c.js.map": "/spelling-bee/static/js/main.034af98c.js.map",
+    "787.aadca95f.chunk.js.map": "/spelling-bee/static/js/787.aadca95f.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.70a27268.css",
-    "static/js/main.5baf32bf.js"
+    "static/css/main.ab0cbd09.css",
+    "static/js/main.034af98c.js"
   ]
 }
