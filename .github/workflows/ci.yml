@@ -64,10 +64,11 @@ jobs:
         run: |
           git config --global user.name $user_name
           git config --global user.email $user_email
-          git remote set-url origin https://${github_token}@github.com/${repository}
           yarn deploy
         env:
           user_name: 'github-actions[bot]'
           user_email: 'github-actions[bot]@users.noreply.github.com'
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          repository: ${{ github.repository }}
+          # gh-pages builds its own authenticated URL from GITHUB_TOKEN; setting
+          # the remote by hand uploaded the token as a username, which GitHub now
+          # rejects, and the job failed asking for a password.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
