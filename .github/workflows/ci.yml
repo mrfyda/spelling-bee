@@ -64,11 +64,12 @@ jobs:
         run: |
           git config --global user.name $user_name
           git config --global user.email $user_email
-          yarn deploy
+          # gh-pages 4 ignores GITHUB_TOKEN and pushes to `origin`, whose
+          # credentials the runner does not expose, so the job failed asking for
+          # a username. Hand it an explicit authenticated URL instead.
+          yarn deploy --repo "https://x-access-token:${GITHUB_TOKEN}@github.com/${repository}.git"
         env:
           user_name: 'github-actions[bot]'
           user_email: 'github-actions[bot]@users.noreply.github.com'
-          # gh-pages builds its own authenticated URL from GITHUB_TOKEN; setting
-          # the remote by hand uploaded the token as a username, which GitHub now
-          # rejects, and the job failed asking for a password.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          repository: ${{ github.repository }}
