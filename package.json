@@ -38,7 +38,8 @@
   },
   "resolutions": {
     "mini-css-extract-plugin": "2.4.5",
-    "autoprefixer": "10.4.5"
+    "autoprefixer": "10.4.5",
+    "@babel/helper-compilation-targets": "^7.27.0"
   },
   "scripts": {
     "start": "react-scripts start",
