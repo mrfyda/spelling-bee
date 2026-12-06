@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/spelling-bee/static/css/main.ab0cbd09.css",
-    "main.js": "/spelling-bee/static/js/main.42f76044.js",
-    "static/js/453.267efa26.chunk.js": "/spelling-bee/static/js/453.267efa26.chunk.js",
+    "main.js": "/spelling-bee/static/js/main.f7a957ae.js",
+    "static/js/453.33fa6b05.chunk.js": "/spelling-bee/static/js/453.33fa6b05.chunk.js",
     "service-worker.js": "/spelling-bee/service-worker.js",
     "index.html": "/spelling-bee/index.html",
     "main.ab0cbd09.css.map": "/spelling-bee/static/css/main.ab0cbd09.css.map",
-    "main.42f76044.js.map": "/spelling-bee/static/js/main.42f76044.js.map",
-    "453.267efa26.chunk.js.map": "/spelling-bee/static/js/453.267efa26.chunk.js.map"
+    "main.f7a957ae.js.map": "/spelling-bee/static/js/main.f7a957ae.js.map",
+    "453.33fa6b05.chunk.js.map": "/spelling-bee/static/js/453.33fa6b05.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.ab0cbd09.css",
-    "static/js/main.42f76044.js"
+    "static/js/main.f7a957ae.js"
   ]
 }
